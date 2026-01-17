@@ -2,8 +2,7 @@
 	import simpleheat from 'simpleheat';
 	import { onMount } from 'svelte';
 
-	export let mapBoxKey =
-		'pk.eyJ1IjoidGNsdWZmIiwiYSI6ImNsbWpoNGJ3MTAzYm8ycXJ4ZDVieTk3ODYifQ.__pspVfdjrgiM_ACd5jhdg';
+	export let mapBoxKey = import.meta.env.VITE_MAPBOX_KEY || '';
 
 	export let responseText: string;
 	export let positionData: {x: number; y: number; z: number}[];
